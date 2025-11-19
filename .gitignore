@@ -1,0 +1,13 @@
+# Ignorer l'environnement virtuel
+.venv/
+
+# Caches Python
+__pycache__/
+*.pyc
+
+# Clés ou fichiers secrets
+.env
+
+# Fichiers système
+.DS_Store
+Thumbs.db
